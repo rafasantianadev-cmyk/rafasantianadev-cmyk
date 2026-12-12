@@ -2,37 +2,51 @@
 
 # Rafael Sant'Ana Simões
 
-**Construindo sistemas que trabalham por você.**
+**AI Engineer · Founder @ Sant'Ana IA**
 
 [![Site](https://img.shields.io/badge/🌐_santanaia.com.br-111827?style=for-the-badge)](https://santanaia.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rafael-sant-ana-simoes)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@rafasantana.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rafaelsantanas)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:comercial@santanaia.com.br)
 
 </div>
 
 ---
 
-**19 anos · Vinhedo, SP · Fundador da Sant'Ana IA**
+19 anos, Vinhedo (SP), estudo Administração na USF. Construo com IA sistemas, sites, integrações e automações que estão em uso por negócios reais.
 
-Solopreneur construindo sistemas de marketing e automação para negócios locais. Resolvo o problema do cliente e entrego a solução digital completa — do site ao CRM, do tráfego pago ao painel de métricas.
-
-Estudo Administração na USF e mercado de luxo no Centro Europeu.
+Meu método: eu defino os requisitos e as regras, o Claude Code escreve, o Codex revisa, eu testo e coloco no ar.
 
 ---
 
-## O que estou construindo
+## Projetos
 
-### [Sant'Ana OS](https://github.com/rafasantianadev-cmyk/santana-os) — SaaS para agência digital solo
-CRM kanban, scraper de leads no Google Maps, fila de WhatsApp com rate control, Claude AI integrado, sync bidirecional com Google Sheets e dashboard financeiro. Servidor HTTP em Python puro — sem framework.
+### [webhook-vendas-idempotente](https://github.com/rafasantianadev-cmyk/webhook-vendas-idempotente)
+Endpoint de webhook de vendas que não perde nem duplica pedido: assinatura HMAC, grava antes de responder, chave única no banco, retentativa e reconciliação. Com testes de reenvio, concorrência e eventos fora de ordem.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude_AI-CC785C?style=flat-square)
 
 ---
 
-### [santanaia.com.br](https://github.com/rafasantianadev-cmyk/santanaia-site) — Site institucional + quiz de diagnóstico
+### Sant'Ana OS (código privado; demonstração na entrevista)
+CRM ligado ao WhatsApp em que um agente de IA classifica a resposta do lead e rascunha a próxima mensagem, que é aprovada antes de sair. Follow-ups diários, reuniões com lembretes, financeiro com DRE, gerenciador de anúncios Meta e Google, integração Shopify por webhook com reconciliação.
+
+Cerca de 51 mil linhas e 47 arquivos de teste; auditoria de segurança com 21 achados tratados; teste de carga de 5 para 30 usuários simultâneos sem erro.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres_%28Supabase%29-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![Linux](https://img.shields.io/badge/VPS_Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![WAHA](https://img.shields.io/badge/WAHA_%28WhatsApp%29-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![Anthropic](https://img.shields.io/badge/API_da_Anthropic-CC785C?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+
+---
+
+### [santanaia.com.br](https://github.com/rafasantianadev-cmyk/santanaia-site): site institucional + quiz de diagnóstico
 Landing page com 7 páginas de serviço, blog SEO em markdown, quiz de diagnóstico com 10 perguntas e Cloudflare Edge Function capturando leads no Supabase.
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -43,7 +57,7 @@ Landing page com 7 páginas de serviço, blog SEO em markdown, quiz de diagnóst
 
 ---
 
-### [Automation Scripts](https://github.com/rafasantianadev-cmyk/automation-scripts) — Marketing no piloto automático
+### [Automation Scripts](https://github.com/rafasantianadev-cmyk/automation-scripts): marketing no piloto automático
 LinkedIn poster (API UGC oficial), Meta poster (IG + FB via Graph API), geração de imagens via ChatGPT Plus com Playwright, e snapshot operacional do negócio via Supabase.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -53,31 +67,22 @@ LinkedIn poster (API UGC oficial), Meta poster (IG + FB via Graph API), geraçã
 
 ---
 
-## Resultados reais
+## Sites no ar
 
-| Indicador | Resultado |
-|-----------|-----------|
-| Pedidos de rota gerados (GMB, zero anúncio pago) | **626** |
-| Sites no ar (Cloudflare Pages / Netlify) | **3** |
-| Clientes ativos | **5+** |
-| Meses operando o negócio solo | **12+** |
+- **[santanaia.com.br](https://santanaia.com.br):** site da Sant'Ana IA.
+- **[mazieroresidencial.com.br](https://mazieroresidencial.com.br):** landing page de empreendimento imobiliário, com mapa de 66 lotes, lead serverless e conversão medida pelo servidor. Do zero ao ar em cerca de 13 h.
+- **[ironferramentas.com.br](https://ironferramentas.com.br):** site B2B com páginas por marca e catálogos, performance mobile de 93 a 97.
+- **[vinhedoluxo.com](https://vinhedoluxo.com):** loja com tema Shopify próprio, integrada ao sistema por webhook.
 
 ---
 
 ## Stack completo
 
 ```text
-Backend     Python (stdlib) · Node.js · Supabase (PostgreSQL)
-Frontend    Next.js 16 · React 19 · TypeScript · Tailwind CSS v4
-Infra       Docker · Cloudflare Pages · Hostinger VPS · Nginx · Traefik
-AI / APIs   Anthropic Claude · Meta Ads API · LinkedIn API · Google Sheets API · GA4
-Automação   Playwright · WAHA (WhatsApp) · Docker Compose
+Backend               Python · Node.js · PostgreSQL (Supabase) · SQLite
+Frontend              HTML/CSS/JS · Next.js · React · TypeScript · Tailwind · Shopify (Liquid)
+Infra                 VPS Linux · Docker · Traefik · Cloudflare (Pages, Functions, KV, DNS) · GitHub
+APIs e integrações    Webhooks · Shopify Admin API · Mercado Pago · Meta e Google Ads APIs · GA4 · WAHA (WhatsApp)
+IA                    Claude Code · Codex · API da Anthropic · OpenAI · Groq · MCP · Higgsfield · ElevenLabs
+Automação             Playwright · n8n · cron
 ```
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rafasantianadev-cmyk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" alt="GitHub Stats" />
-
-</div>
